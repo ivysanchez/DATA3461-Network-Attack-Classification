@@ -23,7 +23,7 @@ Extract the archive and locate these two files:
 - `UNSW_NB15_training-set.csv`
 - `UNSW_NB15_testing-set.csv`
 
-The CSV files are not included in this repository. The other files in the archive are not required.
+The testing set csv file is not included in this repository, as the file is too large. To access that file it must be downloaded form kaggle. The other files in the archive are not required.
 
 ## How to Run
 
