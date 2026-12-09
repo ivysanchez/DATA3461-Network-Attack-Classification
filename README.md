@@ -30,22 +30,26 @@ How effectively can supervised machine learning models distinguish malicious net
 
 The primary evaluation metric is the F1-score for the malicious class, which balances precision and recall.
 
+
 ## Dataset
 
 This project uses the UNSW-NB15 dataset, which contains normal network traffic and various types of malicious network activity.
 
 **Dataset Source:** [UNSW-NB15 Dataset on Kaggle](https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15/data)
 
-Download and extract the archive, then locate the following files:
+The following two files are required to run this project:
 
-- `UNSW_NB15_training-set.csv`
-- `UNSW_NB15_testing-set.csv`
-
-The other files in the archive are not required for this project.
+- `UNSW_NB15_training-set.csv` — Included in this repository.
+- `UNSW_NB15_testing-set.csv` — Must be downloaded separately from Kaggle.
 
 ### Dataset Availability
 
-Due to GitHub file size limitations, the CSV files are not included in this repository. Users must download the dataset separately from Kaggle and follow the file placement instructions below before executing the notebook.
+The training dataset is included in this repository. However, the testing dataset is not included due to GitHub file size limitations.
+
+To access the testing dataset, download and extract the UNSW-NB15 archive from Kaggle and locate `UNSW_NB15_testing-set.csv`.
+
+The other files in the archive are not required for this project.
+
 
 ## Technologies Used
 
@@ -276,29 +280,31 @@ Potential improvements and extensions include:
 - Evaluating model generalization using fresh, independent network traffic datasets.
 - Investigating additional model explainability techniques.
 
+
 ## Repository Structure
 
 ```text
-Network-Attack-Classification/
+DATA3461-Network-Attack-Classification/
 │
-├── Network_Attack_Classification.ipynb
-├── requirements.txt
-├── README.md
 ├── .gitignore
-│
-└── data/
-    └── README.md
+├── Network_Attack_Classification.ipynb
+├── README.md
+├── UNSW_NB15_training-set.csv
+└── requirements.txt
 ```
 
 ### Repository Files
 
 | File | Description |
 | :--- | :--- |
-| `Network_Attack_Classification.ipynb` | Complete machine learning workflow, including preprocessing, model development, evaluation, saved outputs, interpretations, and prediction demonstration. |
+| `Network_Attack_Classification.ipynb` | Complete machine learning workflow, including exploratory data analysis, data preprocessing, feature selection, feature engineering, model development, hyperparameter tuning, evaluation, visualizations, and prediction demonstrations. |
+| `UNSW_NB15_training-set.csv` | Training dataset used for model development, training, and validation. |
 | `requirements.txt` | Python dependencies required for local execution. |
-| `README.md` | Project documentation, methodology, results, and execution instructions. |
-| `.gitignore` | Prevents unnecessary files and large datasets from being tracked by Git. |
-| `data/README.md` | Dataset download and file placement instructions. |
+| `README.md` | Project documentation, methodology, results, limitations, and execution instructions. |
+| `.gitignore` | Specifies files that Git should ignore. |
+
+**Note:** `UNSW_NB15_testing-set.csv` is not included in the repository due to its file size. It must be downloaded from [Kaggle](https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15/data) before running the notebook.
+
 
 ## Conclusion
 
@@ -314,12 +320,4 @@ These findings emphasize the importance of careful data preprocessing, feature e
 
 - UNSW Canberra Cyber for developing the UNSW-NB15 dataset.
 - Kaggle for providing access to the dataset.
-- The University of Texas at Arlington.
-- DATA 3461 — Machine Learning.
 
-## Authors
-
-- **Ivy Sanchez**
-- **Faizah Khan**
-
-Developed as part of the DATA 3461 Machine Learning Final Project at the University of Texas at Arlington.
